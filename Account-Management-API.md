@@ -1,6 +1,7 @@
-The following methods on the Hub API are not yet accessible by 3rd-party apps, only from the Nimiq Safe.
+>**Note:**
+>The following methods on the Hub API are not yet accessible by 3rd-party apps, only from the Nimiq Safe!
 
-They are documented here for completeness and for developer experimentation with their own Hub servers.
+These methods are documented here for completeness and for developer experimentation with their own Hub servers.
 
 - [API Methods](#api-methods)
     - [Signup](#signup)
@@ -11,6 +12,7 @@ They are documented here for completeness and for developer experimentation with
     - [Change Password](#change-password)
     - [Add Address](#add-address)
     - [Rename](#rename)
+- [Request Types](#request-types)
 
 #### Signup
 
